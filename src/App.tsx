@@ -2,7 +2,6 @@ import { Routes, Route } from "react-router-dom";
 import './App.css'
 
 import Entrance from './Entrance';
-import Museum from './Museum';
 import MovingBackground from "./MovingBackground";
 import Page from "./Page";
 import Quiz from "./Quiz";
