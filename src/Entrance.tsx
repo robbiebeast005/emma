@@ -8,13 +8,13 @@ export default function Entrance() {
 
     <div className="App">
       <div className='top'>
-        <img src="public/Title.png" alt="" />
+        <img src={`${import.meta.env.BASE_URL}Title.png`} alt="" />
         <h3><i>(7.5 jaar special)</i></h3>
       </div>
       <div className='center'>
         <img
           id='door'
-          src="public/door.png"
+          src={`${import.meta.env.BASE_URL}Door.png`}
           alt="example"
           onClick={() => navigate("museum")}
         />      

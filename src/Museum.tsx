@@ -2,13 +2,13 @@ import { Link } from "react-router-dom";
 
 
 const exhibits = [
-  { title: "Jaar 1", img: "/public/Door2.jpg", href: "/museum/page" },
-  { title: "Jaar 2", img: "/public/Door2.jpg", href: "/museum/page" },
-  { title: "Jaar 3", img: "/public/Door2.jpg", href: "/museum/page" },
-  { title: "Jaar 4", img: "/public/Door2.jpg", href: "/museum/page" },
-  { title: "Jaar 5", img: "/public/Door2.jpg", href: "/museum/page" },
-  { title: "Jaar 6", img: "/public/Door2.jpg", href: "/museum/page" },
-  { title: "Jaar 7", img: "/public/Door2.jpg", href: "/museum/page" },
+  { title: "Jaar 1", img: `${import.meta.env.BASE_URL}Door2.jpg`, href: "/museum/page" },
+  { title: "Jaar 2", img: `${import.meta.env.BASE_URL}Door2.jpg`, href: "/museum/page" },
+  { title: "Jaar 3", img: `${import.meta.env.BASE_URL}Door2.jpg`, href: "/museum/page" },
+  { title: "Jaar 4", img: `${import.meta.env.BASE_URL}Door2.jpg`, href: "/museum/page" },
+  { title: "Jaar 5", img: `${import.meta.env.BASE_URL}Door2.jpg`, href: "/museum/page" },
+  { title: "Jaar 6", img: `${import.meta.env.BASE_URL}Door2.jpg`, href: "/museum/page" },
+  { title: "Jaar 7", img: `${import.meta.env.BASE_URL}Door2.jpg`, href: "/museum/page" },
 ];
 
 export default function Museum() {

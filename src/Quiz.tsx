@@ -56,7 +56,7 @@ export default function QuizPage() {
   return (
     <div className="quiz-page">
       <h1 className="title">💘 Love Quiz</h1>
-      {foto ? (<img id="quiz-image" src="public/emmarobin.jpg" alt="Quiz" />) : (<div></div>)}
+      {foto ? (<img id="quiz-image" src={`${import.meta.env.BASE_URL}emmarobin.jpg`} alt="Quiz" />) : (<div></div>)}
       {!finished ? (
         <div className="quiz-card">
           <h2>{question.question}</h2>

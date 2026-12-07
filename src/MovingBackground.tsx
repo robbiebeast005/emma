@@ -1,10 +1,10 @@
 import "./MovingBackground.css";
 
 const images = [
-  "public/scroll1.jpg",
-  "public/scroll2.jpg",
-  "public/scroll3.jpg",
-  "public/scroll5.jpg",
+  `${import.meta.env.BASE_URL}scroll1.jpg`,
+  `${import.meta.env.BASE_URL}scroll2.jpg`,
+  `${import.meta.env.BASE_URL}scroll3.jpg`,
+  `${import.meta.env.BASE_URL}scroll5.jpg`,
 ];
 
 export default function MovingBackground() {

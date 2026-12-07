@@ -23,11 +23,11 @@ export default function AnniversaryPage() {
       <section className="section">
         <h2>Swap gap</h2>
         <p>Helaas moeten we bij het begin beginnen en dan is het eerste waar ik aan moet denken de swag gap</p>
-        <img className="swaggap" src="public/Swag1.jpg" alt="" />
+        <img className="swaggap" src={`${import.meta.env.BASE_URL}Swag1.jpg`} alt="" />
         <p>Dit is iets wat vanaf jonge leeftijd begonnen is</p>
-        <img className="swaggap" src="public/Swag2.jpg" alt="" />
+        <img className="swaggap" src={`${import.meta.env.BASE_URL}Swag2.jpg`} alt="" />
         <p>Zoals je kan zien had jij vroeger al hele enge drip, maar gelukkig heb je mij gered van swagloos zijn</p>
-        <img className="swaggap" src="public/Swag3.jpg" alt="" />
+        <img className="swaggap" src={`${import.meta.env.BASE_URL}Swag3.jpg`} alt="" />
 
       </section>
 
